@@ -1,0 +1,91 @@
+Fakultet,Kategorija,Broj
+FDM,Ostalo,33
+FDM,Profesor,16
+FIST,Ostalo,51
+FIST,Profesor,21
+FKT,Ostalo,92
+FKT,Profesor,36
+FMEFB,Ostalo,49
+FMEFB,Profesor,34
+FPN,Ostalo,17
+FPN,Profesor,20
+FPRN,Ostalo,67
+FPRN,Profesor,36
+FPTBHE,Ostalo,36
+FPTBHE,Profesor,23
+FSM,Ostalo,24
+FSM,Profesor,13
+FU,Ostalo,28
+FU,Profesor,23
+HS,Ostalo,41
+HS,Profesor,41
+POL,Ostalo,43
+POL,Profesor,13
+
+Fakultet,Sirova titula,Broj
+FDM,Saradnik,16
+FDM,Vanredni profesor,12
+FDM,Saradnik iz prakse,10
+FDM,Docent,5
+FDM,Redovni profesor,4
+FDM,Asistent,2
+FIST,Saradnik,35
+FIST,Redovni profesor,11
+FIST,Vanredni profesor,10
+FIST,Docent,8
+FIST,Saradnik iz prakse,7
+FIST,Asistent,1
+FKT,Saradnik,48
+FKT,Vanredni profesor,25
+FKT,Docent,20
+FKT,Saradnik iz prakse,17
+FKT,Redovni profesor,11
+FKT,Asistent,7
+FMEFB,Saradnik,31
+FMEFB,Redovni profesor,18
+FMEFB,Vanredni profesor,16
+FMEFB,Docent,11
+FMEFB,Saradnik iz prakse,4
+FMEFB,Asistent,3
+FPN,Redovni profesor,19
+FPN,Docent,7
+FPN,Asistent,5
+FPN,Saradnik,5
+FPN,Vanredni profesor,1
+FPRN,Saradnik,43
+FPRN,Vanredni profesor,20
+FPRN,Redovni profesor,16
+FPRN,Docent,13
+FPRN,Asistent,7
+FPRN,Saradnik iz prakse,4
+FPTBHE,Saradnik,16
+FPTBHE,Redovni profesor,13
+FPTBHE,Docent,13
+FPTBHE,Vanredni profesor,10
+FPTBHE,Saradnik iz prakse,4
+FPTBHE,Asistent,3
+FSM,Saradnik,10
+FSM,Redovni profesor,7
+FSM,Asistent,7
+FSM,Vanredni profesor,6
+FSM,Saradnik iz prakse,4
+FSM,Docent,3
+FU,Redovni profesor,17
+FU,Saradnik,15
+FU,Asistent,9
+FU,Vanredni profesor,6
+FU,Docent,4
+HS,Redovni profesor,33
+HS,Saradnik,19
+HS,Docent,11
+HS,Asistent,9
+HS,Vanredni profesor,8
+HS,Saradnik iz prakse,2
+POL,Saradnik,20
+POL,Saradnik iz prakse,11
+POL,Redovni profesor,8
+POL,Docent,7
+POL,Vanredni profesor,5
+POL,Asistent,5
+
+Fakultet,Funkcija,Broj
