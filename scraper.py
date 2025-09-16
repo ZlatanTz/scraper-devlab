@@ -14,8 +14,9 @@ urlObj = {
   'FPTBHE': 'https://fptbhe.udg.edu.me/predavaci/',
   'FSM'   : 'https://fsm.udg.edu.me/predavaci/',
   'FDM'   : 'https://fdm.udg.edu.me/predavaci/',
-  'FLF'   : 'https://flf.udg.edu.me/predavaci/',
-  'FPRN'  : 'https://fprn.udg.edu.me/predavaci/'
+  'FLF'   : 'https://ff.udg.edu.me/predavaci/',
+  'FPRN'  : 'https://fprn.udg.edu.me/predavaci/',
+
 }
 
 headers = {"User-Agent": "Mozilla/5.0"}

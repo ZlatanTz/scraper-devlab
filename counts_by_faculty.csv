@@ -5,6 +5,8 @@ FIST,Ostalo,51
 FIST,Profesor,21
 FKT,Ostalo,92
 FKT,Profesor,36
+FLF,Ostalo,13
+FLF,Profesor,9
 FMEFB,Ostalo,49
 FMEFB,Profesor,34
 FPN,Ostalo,17
@@ -41,6 +43,11 @@ FKT,Docent,20
 FKT,Saradnik iz prakse,17
 FKT,Redovni profesor,11
 FKT,Asistent,7
+FLF,Saradnik,7
+FLF,Vanredni profesor,6
+FLF,Redovni profesor,3
+FLF,Docent,3
+FLF,Asistent,3
 FMEFB,Saradnik,31
 FMEFB,Redovni profesor,18
 FMEFB,Vanredni profesor,16
